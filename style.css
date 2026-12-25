@@ -551,12 +551,13 @@ img { max-width: 100%; height: auto; display: block; }
 
 .endorsement-strip {
   max-width: 900px;
-  margin: 0 auto 48px;
+  margin: 56px auto 0;
   padding: 22px 26px;
-  background: #F4FAF6;
-  border: 1px solid rgba(22, 101, 52, 0.2);
-  border-left: 4px solid #15803D;
+  background: linear-gradient(135deg, #F0F6FC 0%, #FFFFFF 100%);
+  border: 1px solid rgba(0, 90, 156, 0.16);
+  border-left: 4px solid var(--primary);
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
 }
 .endorsement-title {
   font-family: 'Inter', sans-serif;
@@ -564,7 +565,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #14532D;
+  color: var(--primary);
   margin-bottom: 12px;
 }
 .endorsement-list {
@@ -585,7 +586,7 @@ img { max-width: 100%; height: auto; display: block; }
   position: absolute;
   left: 0;
   top: 0;
-  color: #15803D;
+  color: var(--primary-light);
   font-weight: 700;
 }
 
@@ -1366,7 +1367,7 @@ img { max-width: 100%; height: auto; display: block; }
 
   .clinical { padding: 56px 0; }
   .endorsement-list { grid-template-columns: 1fr; gap: 10px; }
-  .endorsement-strip { padding: 18px 18px; margin-bottom: 36px; }
+  .endorsement-strip { padding: 18px 18px; margin-top: 40px; }
   .timeline-item { padding-left: 58px; margin-bottom: 28px; }
   .timeline::before { left: 19px; }
   .timeline-dot { left: 0; width: 40px; height: 40px; }
