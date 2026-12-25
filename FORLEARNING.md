@@ -60,6 +60,11 @@ We used native HTML `<details>` for all 5 project cards instead of JavaScript mo
 | 10 | Raw newline inside JS single-quoted string | Found in `sections-reference.html` `#copy-ai-btn` snippet | Escaped as `\n\n` and verified with `node --check main.js` |
 | 11 | Injected editor noise (`data-page-node-id`, `__dm_no_drag_style__`) | Leftover attributes from a drag-drop web editor | Rewrote clean semantic HTML from scratch |
 | 12 | Handoff package untracked in repo root | Contains `REPLACE_WITH_*` templates that could pollute GitHub Pages | Added `portfolio-agent-handoff-package/` to `.gitignore` |
+| 13 | Duplicate standalone `#hanskatarina` before `#kokemus` | Repeated the Tarvikejärjestelmä story ahead of clinical experience | Removed standalone section and kept the concise glove hook inside `#projekti-tarvikejarjestelma` |
+| 14 | Dual nav underline & stuck active highlight | `IntersectionObserver` `threshold: 0.25` failed on tall `#projektit` (>2000 px) | Replaced with deterministic scroll-position spy in `main.js` |
+| 15 | Washed-out `.reveal` cards on fast jumps | `0.7s` fade-in stayed translucent after anchor jumps | Sped up to `0.35s` and immediately revealed elements already in/above viewport |
+| 16 | Cropped square Microsoft Forms preview (`tarvikejarjestelma-preview.png`) | `object-fit: cover` clipped the form header in a `16:10` box | Switched that card's preview to `object-fit: contain` with white background and padding |
+| 17 | Desktop Hero `2+1` CTA wrap & mobile pill/footer alignment | Fixed `max-width` / left-aligned pill / inline footer wrap | Widened `.hero-content`, tightened button padding, centered mobile availability pill, kept `.footer-org` together as `inline-block` |
 
 ---
 

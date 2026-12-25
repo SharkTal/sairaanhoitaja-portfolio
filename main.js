@@ -28,10 +28,24 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -32px 0px'
+      threshold: 0.01,
+      rootMargin: '0px 0px 80px 0px'
     });
     reveals.forEach((el) => observer.observe(el));
+
+    // Also immediately reveal anything already in or above the viewport on scroll/jump
+    const revealVisible = () => {
+      reveals.forEach((el) => {
+        if (el.classList.contains('visible')) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight + 40) {
+          el.classList.add('visible');
+          observer.unobserve(el);
+        }
+      });
+    };
+    window.addEventListener('scroll', revealVisible, { passive: true });
+    revealVisible();
   }
 
   // ===== NAVBAR SCROLL EFFECT =====
@@ -125,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  // ===== STAT COUNTER ANIMATION =====
+  // ===== STAT COUNTER ANIMATION (snappy ~240ms) =====
   const statNumbers = document.querySelectorAll('.stat-number');
   if (!prefersReducedMotion && 'IntersectionObserver' in window) {
     const statObserver = new IntersectionObserver((entries) => {
@@ -134,36 +148,43 @@ document.addEventListener('DOMContentLoaded', () => {
         const el = entry.target;
         const target = parseInt(el.dataset.count || '0', 10);
         const suffix = el.dataset.suffix || '';
-        let current = 0;
-        const increment = Math.max(1, Math.ceil(target / 35));
+        const steps = 10;
+        let step = 0;
         const timer = setInterval(() => {
-          current += increment;
-          if (current >= target) {
-            current = target;
-            clearInterval(timer);
-          }
-          el.textContent = String(current) + suffix;
-        }, 28);
+          step += 1;
+          const value = step >= steps ? target : Math.round((target * step) / steps);
+          el.textContent = String(value) + suffix;
+          if (step >= steps) clearInterval(timer);
+        }, 22);
         statObserver.unobserve(el);
       });
-    }, { threshold: 0.4 });
+    }, { threshold: 0.2 });
     statNumbers.forEach((el) => statObserver.observe(el));
   }
 
-  // ===== ACTIVE NAV LINK HIGHLIGHT =====
-  const sections = document.querySelectorAll('main section[id]');
-  const navAnchors = document.querySelectorAll('.nav-links a');
-  if ('IntersectionObserver' in window && sections.length && navAnchors.length) {
-    const sectionObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const id = entry.target.getAttribute('id');
-        navAnchors.forEach((a) => {
-          a.classList.toggle('active', a.getAttribute('href') === `#${id}`);
-        });
+  // ===== ACTIVE NAV LINK HIGHLIGHT (scroll-position based for tall sections) =====
+  const sections = Array.from(document.querySelectorAll('main section[id]'));
+  const navAnchors = Array.from(document.querySelectorAll('.nav-links a'));
+  if (sections.length && navAnchors.length) {
+    const updateActiveNav = () => {
+      const offset = (nav ? nav.offsetHeight : 0) + 120;
+      const scrollPos = window.scrollY + offset;
+      let activeId = '';
+      for (const s of sections) {
+        if (s.offsetTop <= scrollPos) {
+          activeId = s.getAttribute('id') || '';
+        }
+      }
+      // If user scrolled to the very bottom, highlight the last nav section
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+        activeId = 'yhteystiedot';
+      }
+      navAnchors.forEach((a) => {
+        a.classList.toggle('active', a.getAttribute('href') === `#${activeId}`);
       });
-    }, { threshold: 0.25, rootMargin: '-80px 0px -50% 0px' });
-    sections.forEach((s) => sectionObserver.observe(s));
+    };
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
   }
 
   // ===== 1-CLICK SHARE / COPY HELPERS =====
