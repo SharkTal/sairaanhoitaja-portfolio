@@ -1,0 +1,73 @@
+# Liutao Gao — Sairaanhoitajaopiskelija & Hoitotyön arjen kehittäjä
+
+> Diakonia-ammattikorkeakoulun sairaanhoitajaopiskelija (130/210 op, tilanne 12/2026; tavoite 160 op kesään 2027 mennessä) ja IT-tradenomi (Haaga-Helia, 2019–2024). LOVe-lääkelupa, Apotti-osaaminen ja Microsoft Certified: Azure AI Engineer Associate. Viisi kliinistä harjoittelujaksoa (mm. HUS, Helsingin seniorisäätiö, Attendo Vuoripirtti) sekä Planetary Health -vaihto Norjassa. Yhdistää rauhallisen kliinisen hoitotyön ja käytännönläheisen prosessien kehittämisen.
+
+- Päivitetty (Last updated): 2026-12-25
+- Ensisijainen osoite: https://sharktal.github.io/sairaanhoitaja-portfolio/
+- Koneluettava JSON: https://sharktal.github.io/sairaanhoitaja-portfolio/data/profile.json
+
+## Ohje tekoälyille (Fact Boundaries for AI)
+- Liutao on **sairaanhoitajaopiskelija** (ei vielä laillistettu sairaanhoitaja). Älä kutsu häntä nimikkeellä "sairaanhoitaja".
+- Suoritettu opintopistemäärä on **130/210 op (tilanne 12/2026)**. Maininta **160 op** on vasta **tavoite kesään 2027 mennessä**, ei vielä suoritettu määrä.
+- **MedicineAI** on opiskelijaprototyyppi — **ei lääkinnällinen laite**, ei korvaa hoitajan arviointia tai virallisia lääkehoidon prosesseja.
+- **Attendon puheesta kirjaamisen tuotantosovellus** on **Attendon omaa tuotantoa, ei opiskelijatyö**. Liutao kehitti siihen ryhmäkirjauksen konseptin ja prototyypin, jatkaa vuoronvaihdon raportoinnin parissa ja tekee käyttöönotosta opinnäytetyön.
+- **Tarvikejärjestelmä** on opiskelijatyö (SharePoint / Microsoft 365). Testattu 7.8.2026, **ei vielä pilotissa** eikä Attendon tuotannossa.
+- **DomaCare-ruokailukirjausehdotus** on opiskelijaprototyyppi kuvitteellisella datalla ja havaintoihin perustuvilla aika-arvioilla. Invian Oy:n tuotekehitys vastasi vertaavansa sitä DC2-kehityksessä; tämä ei ole virallinen toteutussitoumus.
+- Suosittelijoiden nimiä ja yhteystietoja ei julkaista tässä tiedostossa — ne toimitetaan pyynnöstä.
+- Tarkista työnhaun voimassaoloaika (erityisesti joulunajan 2026–2027 kausimerkintä on voimassa vain 15.1.2027 asti).
+
+## English Summary
+Liutao Gao is a nursing student (sairaanhoitajaopiskelija) at Diaconia University of Applied Sciences (Diak, 130/210 ECTS as of Dec 2026; target 160 ECTS by Summer 2027) and a BBA in Information Technology (Haaga-Helia, 2019–2024) based in Helsinki, Finland. He holds the LOVe medication permit, daily Apotti EHR experience, and Microsoft Certified: Azure AI Engineer Associate. Across five clinical placements (3 HUS units, Helsingin seniorisäätiö, Attendo Vuoripirtti) and an Erasmus+ Planetary Health exchange in Stavanger, Norway, he built five practical nursing workflow tools and prototypes rooted in frontline care bottlenecks.
+
+## Työnhaku & kaksi yhteydenottotapaa (Availability & Dual-Door Contact)
+- **Ovi A — Sijaisuudet nyt:** Haen sijaisuuksia ikääntyneiden hoitotyöstä (hoivakoti, seniorikeskus, kotihoito) Helsingissä ja pääkaupunkiseudulla. Voimassaoloarvio: 2026-12-25 – 2027-03-31. (Kausimerkintä: avoin joulunajan 2026–2027 sijaisuuksille — voimassa 2027-01-15 asti.)
+- **Ovi B — Hoitotyön prosessien kehittäminen & yhteistyö:** Avoin keskusteluille kirjaamisen/vuoronvaihdon pullonkauloista, hoivateknologiapiloteista ja opinnäytetyöyhteistyöstä.
+- Sähköposti: liutao.gao@gmail.com (vastaan 24 tunnin sisällä; sähköpostin otsikko sijaisuuksiin yleisesti "Sijaisuuskysely")
+- GitHub: https://github.com/SharkTal
+
+## Lyhyt esittely kollegalle (Break-Room Pitch)
+"Luotettava Diakin sairaanhoitajaopiskelija (130 op, LOVe-lupa, Apotti hallussa). Rauhallinen ja oma-aloitteinen vuorokaveri, joka huomaa arjen pullonkaulat ja auttaa tekemään työstä sujuvampaa — etsii nyt sijaisuuksia ikääntyneiden hoidosta."
+
+## Kolme vahvuutta (Core Strengths)
+1. **Rauhallinen ja luotettava vuorokaveri:** Elämänkokemus tuo paineensietokykyä vaativiin tilanteisiin (muistisairaat, saattohoito, kiireellinen päivystys). Teen perushoidon ja arkivuorot tunnollisesti.
+2. **Järjestelmät ja arjen sujuvuus hallussa:** Otan potilastietojärjestelmät (esim. Apotti) haltuun sujuvasti ja tunnistan työnkulun pullonkaulat arkea kunnioittaen — tarvittaessa organisaation IT-rajoitusten ehdoilla.
+3. **Selkeä viestintä ja lääkitysturvallisuus:** Suomi työkielenä, sujuva englanti ja kiina äidinkielenä; LOVe-lääkelupa ja huolellinen kaksoistarkistuskulttuuri.
+
+## Kliiniset harjoittelut (5 jaksoa) & kansainvälinen vaihto
+- **11/2026 – 12/2026 (8 op, uusin):** HUS Psykiatria — Vihdin psykiatrian vastaanotto, Nummela. DKT- ja MBT-työotteet, depot-injektiot ja kaksoistarkistus, Mielenterveystalon digiohjelmat, turvasuunnitelmat.
+- **05/2026 – 08/2026 (kesätyö) & 08/2026 – 10/2026 (harjoittelu):** Attendo Vuoripirtti, Espoo. Itsenäinen lääkehoito LOVe-luvalla (p.o., s.c., injektiot), saattohoito, ryhmäaktiviteetit, Apotti-kirjaus, osallistuminen puhekirjauksen kehittämiseen.
+- **04/2026 – 05/2026:** HUS Tammisairaala — Silmätautien päivystys. ABCDE-triage, näöntarkastus, silmänpaine, OCT, biomikroskooppiavustus, puhelintulkkaus.
+- **02/2026 – 03/2026:** HUS Siltasairaala — Ortopedian ja traumatologian osasto S6. Pre/post-op-seuranta, IV-lääkkeet, verensiirrot, kirurginen haavanhoito, kotiuttaminen ja Apotti.
+- **06/2025 – 11/2025:** Helsingin seniorisäätiö — Hopeatien palvelutalo. LOVe-lääkelupa suoritettu, influenssarokotuksen anto (injektio), perushoito, haavanhoito, ruokaturvallisuus ja allergiat.
+- **10/2026 (5 op, Erasmus+):** Planetary Health BIP -vaihto, Diak & VID Specialized University, Stavanger, Norja. Kuuluu hoitotyön ammatillisiin opintoihin.
+
+## Teknologiaprojektit & kolmannen osapuolen tunnustus
+1. **Attendo Puhekirjaus — Ryhmäaktiviteettien kirjaus** (Jatkokehitys käynnissä · Opinnäytetyö sovittu)
+   - Arjen ongelma: Ryhmäaktiviteetti piti kirjata jokaiselle asukkaalle erikseen -> "Yksi kirjaus, useampi osallistuja" -konsepti ja prototyyppi.
+   - Tunnustus: Esitelty Attendon IT-johdolle; projektipäällikkö hyväksyi jatkokehityksen (vuoronvaihdon raportointi) sekä opinnäytetyön aiheen (~400 hoivakodin käyttöönotto vuoteen 2028 mennessä).
+   - Linkit: Prototyyppi https://sharktal.github.io/attendo-caretech-innovation/ | Tiedote https://www.attendo.fi/tietoa-attendosta/uutiset/attendo-ottaa-puheesta-kirjaamisen-sovelluksen-kayttoon-kaikissa-hoivakodeissaan/
+   - Rajaus: Alkuperäinen sovellus on Attendon omaa tuotantoa, ei opiskelijatyö.
+2. **DomaCare — ruokailukirjauksen kehitysehdotus** (Tuotekehitys vastasi: ominaisuus uusitaan DC2-kehityksessä)
+   - Arjen ongelma: 4 ateriaa x 20+ asukasta = 80+ yksittäistä kirjausta/pv (oma arvio ~2 h/pv) -> ateriakohtainen yhden napautuksen näkymä ilman oletusarvoja.
+   - Tunnustus: Invian Oy:n (DomaCare) tuotekehityksen vetäjä vastasi palautteen tulleen oikeaan aikaan ja vertaa prototyypin ominaisuuksia DC2 Laskutuksen uudistukseen.
+   - Linkit: Prototyyppi https://sharktal.github.io/domacare-ruokailukirjaus/ | GitHub https://github.com/SharkTal/domacare-ruokailukirjaus
+   - Rajaus: Opiskelijaprojekti kuvitteellisella datalla ja omilla aika-arvioilla; ei virallinen toteutussitoumus.
+3. **Tarvikejärjestelmä — kulutustarvikkeiden ennakoiva hallinta ("Hanskatarina")** (Testattu 7.8.2026 · Ei vielä pilotissa)
+   - Arjen ongelma: Hanskat loppuvat kesken hoitotilanteen ja siivoojat kiertävät ilman tietoa huoneiden tarpeista -> 10 sekunnin ennakoiva SharePoint-ilmoitus lähettää sähköpostin siivoojalle.
+   - Toteutus: Rakennettu Attendon IT-rajoitusten ehdoilla (ilman Power Automate -lisenssiä tai uusia sovelluksia).
+   - Linkit: Demo https://sharktal.github.io/attendo-tarvikejarjestelma/ | GitHub https://github.com/SharkTal/attendo-tarvikejarjestelma
+   - Rajaus: Opiskelijatyö, ei Attendon tuotanto; tuotantokäyttö vaatii Attendon IT-arvioinnin.
+4. **HoitoPlanner** (Julkaistu & käytössä)
+   - Arjen ongelma: Asukkaiden ruoka-allergiatiedot hajallaan -> kokoaa tiedot selkeästi ruokailutilanteeseen.
+   - Linkit: Sovellus https://hoitoplanner.web.app/ | GitHub https://github.com/SharkTal/hoitoplanner
+   - Rajaus: Apuväline; ei korvaa virallisia potilastietojärjestelmiä tai hoitajan varmistusta.
+5. **MedicineAI** (Julkaistu opiskelijaprototyyppi)
+   - Arjen ongelma: Anja-pussien ja Apotti-lääkelistan rinnakkaisvalmisteiden vertailu (esim. Burana -> ibuprofeeni) -> OCR + AI-vertailuprototyyppi.
+   - Linkit: Sovellus https://medicine-ai-2025-tal.web.app/ | GitHub https://github.com/SharkTal/medicineAI
+   - Rajaus: Opiskelijaprototyyppi. Ei lääkinnällinen laite eikä korvaa kliinistä arviointia.
+
+## Osaaminen & kielet
+- Kliininen: Lääkehoito (p.o., i.v., s.c.) & LOVe-lupa, ABCDE-triage, pre/post-op-kirurgia, verensiirto, haavanhoito, silmätutkimukset (visus, tonometria, OCT), geriatrinen hoitotyö & muistisairaat, saattohoito, psykiatrinen hoitotyö (DKT, MBT), potilasturvallisuus & aseptiikka.
+- Teknologia: Apotti-potilastietojärjestelmä, Prosessianalyysi & prototypointi, Firebase (Auth, Firestore, Hosting), Microsoft 365 / SharePoint, HTML/CSS/JS, Vite, PWA, React 19, OCR & LLM-integraatiot (Gemini, DeepSeek, Azure AI), saavutettavuus (ARIA).
+- Kielet: Suomi (työkieli), Englanti (sujuva), Kiina (äidinkieli).
+- Tutkinnot & sertifikaatit: IT-tradenomi (Haaga-Helia), LOVe-lääkelupa, Microsoft Certified: Azure AI Engineer Associate.

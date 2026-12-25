@@ -1,89 +1,84 @@
-# 🧠 FORLEARNING — Portfolio-Sivusto (v2: HUS Clinical Blue)
+# FORLEARNING — Portfolio v3: Human-First + AI-Ready Dual-Layer Architecture
 
-## The Big Picture: Arkkitehtuuri
+## The Big Picture: A Hospital Reception Desk + Structured EHR Feed
 
-Kuvittele tämä portfolio-sivusto kuin **sairaalan aula**:
+Think of the upgraded portfolio like a modern **hospital clinic**:
 
-- **HTML (`index.html`)** = Aulan suunnittelu. Missä on info-taulu, missä odotustila, missä ohjeet lääkäreille. Rakenne ja järjestys.
-- **CSS (`style.css`)** = Sairaalan brändi. HUS:n sininen, puhtaan valkoinen tausta, luottamusta herättävät värit. Design System = brändikirja.
-- **JS (`main.js`)** = Automaattiset ovet ja valaistus. Sivuston animaatiot ja navigaation logiikka.
+- **The Human Layer (`index.html` + `style.css`)** is the **reception desk and waiting room**. A tired ward manager or colleague scrolling on their phone during a break wants calm clarity in 10 seconds: *"Are you a safe, reliable nursing student (`sairaanhoitajaopiskelija`), do you have LOVe and Apotti, and how do I reach you?"* They should never be hit with a wall of IT jargon.
+- **The Progressive Disclosure Layer (`<details><summary>`)** is the **patient folder on the desk**. The cover shows the key summary, status badge, and safety disclaimer. IT-minded readers or curious directors open the folder for the full story, tech stack, and links.
+- **The Machine / AI Layer (`llms.txt`, `data/profile.json`, `robots.txt`, `sitemap.xml`, JSON-LD)** is the **structured HL7/EHR data feed**. Search engines, AI recruiting assistants, and browser agents read clean, unambiguous facts with strict boundaries (`isMedicalDevice: false`, `creditsAsOf: "2026-12"`, `validThrough: "2027-01-15"`) so they never hallucinate your title or claim an employer's production app as your own.
 
-### Tiedostorakenne
+### Key File Map
 ```
-portfolio/
-├── index.html          ← Sisältö ja rakenne
-├── style.css           ← HUS Clinical Blue Design System
-├── main.js             ← Animaatiot + interaktiot
-└── images/
-    ├── hero-bg.png     ← Hero-taustakuvan varjo (hyvin haalea)
-    ├── profile-photo.jpg ← Oma kuvasi HUS-sairaala-asussa
-    ├── hoitoplanner-preview.png
-    └── medicineai-preview.png
+sairaanhoitaja-portfolio/
+├── index.html          ← 6-section human-first HTML + Schema.org JSON-LD
+├── style.css           ← HUS Clinical Blue + compact mobile Hero + native accordion animations
+├── main.js             ← Accessible mobile nav, date expiry, auto-open <details>, 1-click copy
+├── llms.txt            ← Plain-Markdown briefing for LLMs & HR AI tools
+├── data/
+│   └── profile.json    ← Structured source-of-truth JSON (zero referee PII)
+├── robots.txt          ← Crawler directives pointing to sitemap.xml
+├── sitemap.xml         ← Canonical URL index (root + llms.txt)
+└── images/             ← Preserved portraits & project previews
 ```
-
-## Technical Decisions: Miksi valittiin X eikä Y?
-
-### 1. Miksi väri vaihdettiin tealista siniseen?
-**Ennen:** `#1A5F5A` (tumma teal) + musta tausta → "Koodarin portfolio"  
-**Jälkeen:** `#005A9C` (HUS-sininen) + vaalea tausta → "Sairaanhoitajan portfolio"
-
-**Trade-off:** Menetimme "wau, hieno dark mode" -efektin. Mutta saimme **rekrytoijan luottamuksen**. Hoitotyön päällikkö ei etsi visuaalista vaikuttamista — hän etsii puhtautta, ammattimaisuutta ja turvallisuutta. Väritearäpäätös oli **strateginen, ei esteettinen**.
-
-### 2. Miksi vaaleaa taustaa?
-Katso suomalaisten terveydenhuollon sivustoja:
-- **HUS.fi** → Valkoinen + sininen
-- **Terveystalo.com** → Valkoinen + vihreä
-- **Mehiläinen.fi** → Valkoinen + violetti
-
-Kaikki käyttävät vaaleaa taustaa, koska terveydenhuollossa vaaleus = puhtaus = luotettavuus. Tumma teema = "hakkeri" tai "pelaaja".
-
-### 3. Miksi "Kliininen kokemus" osio ennen projekteja?
-Rekrytoija skannaa sivua 6–10 sekuntia. Jos ensimmäinen sisältö projekteina olevista on "HoitoPlanner (Vanilla JS, Firebase)", hän luulee sinun olevan IT-ammattilainen. Kun ensimmäinen sisältö on "Silmätautien päivystys — Triage ja ABCDE", hän ymmärtää heti: **tämä on hoitaja**.
-
-### 4. Miksi painikkeet ovat erilaiset?
-```
-[██ Kliininen kokemus ██]  ← Sininen täytetty = TÄMÄ ON TÄRKEINTÄ
-[ ⬜ Teknologiaprojektit ]  ← Sininen reunus = lisäbonus
-```
-Tämä on UX-periaate nimeltä **Visual Hierarchy**. Silmä menee aina ensin vahvimpaan elementtiin.
-
-## The Struggle Log
-
-| Ongelma | Ratkaisu | Opetus |
-|---------|----------|--------|
-| Kuva ei näkynyt (väärä tiedostomuoto) | Etsittiin .jpg oikeasta kansiosta | Tiedostopäätteet merkitsevät |
-| Tumma nav ei toiminut vaalealla pohjalla | Muutettiin kaikki nav-värit: teksti, tausta, hamburger | Teeman vaihto = kaikki koskevat elementit |
-| Footer-teksti ei näkynyt | `--text-hero-sub` oli nyt tumma → muutettiin `rgba(255,255,255,0.6)` | CSS-muuttujat periytyvät — muutokset voivat rikkoa muualla |
-| Mobiilivalikko läpinäkymätön tumma | `background: rgba(255,255,255,0.98)` + `box-shadow` | Mobile nav on erillinen overlay, vaatii omat tyylit |
-
-## The Engineer's Mindset
-
-### 1. "Design System" -ajattelu pelasti tunteja
-Koska käytimme CSS Custom Properties (`:root`-muuttujia), koko värimaailman vaihto vaati vain ~20 muuttujan muokkaamisen. Jos värit olisivat olleet kovakoodattu joka paikkaan, jouduttaisiin muokkaamaan ~200 riviä.
-
-**Opetus:** Aina kun aloitat projektin, määritä design tokens ensin. Se on investointi tulevaisuuteen.
-
-### 2. "Kohderyhmäajattelu" > "Henkilökohtainen maku"
-Minä (kehittäjä) rakastan tummia teemoja. Mutta **kohderyhmäni** (hoitotyön esimiehet) luottavat vaaleisiin, puhtaisiin asetteluihin. Tein valinnan kohderyhmän perusteella, en oman makuni.
-
-**Opetus:** Joka kerta kun rakennat jotain, kysy: "Kuka tätä käyttää?" — ei "Mikä on tyylikästä?"
-
-### 3. "Kerroksellinen viestintä" — Strateginen kommunikaatio
-Portfolio rakentuu kerroksina kuin hoitotyön prosessi:
-1. **Arviointi** (Hero): Kuka olen? → Sairaanhoitaja + koodaaja
-2. **Suunnitelma** (Kokemus): Mitä olen tehnyt? → Kolme kliinistä jaksoa
-3. **Toteutus** (Projektit): Miten ratkaisin ongelmia? → HoitoPlanner + MedicineAI
-4. **Arviointi** (Osaaminen + Yhteystiedot): Mitä osaan? Miten tavoitat minut?
 
 ---
 
-## 📝 Test Your Knowledge
+## Technical Decisions: Why X Over Y?
 
-### 1. The "Why" — Miksi?
-CSS-tiedostossa on muuttuja `--primary-glow: rgba(0, 90, 156, 0.1)`. Miksi käytetään `rgba()`-funktiota eikä suoraan HEX-väriä `#005A9C`? Mitä hyötyä läpinäkyvyydestä on?
+### 1. Native `<details><summary>` vs. Custom JS Tabs / Modals
+We used native HTML `<details>` for all 5 project cards instead of JavaScript modals or hidden tabs.
+- **Why it wins:** Zero JS required to toggle, built-in keyboard/screen-reader support, crawlable by AI and search bots, and still findable with browser Ctrl+F (`::details-content` uses `content-visibility: hidden` instead of `display: none`).
+- **Trade-off:** Smooth height animation (`interpolate-size: allow-keywords`) is progressive enhancement — modern Chromium animates smoothly while Firefox/Safari toggle cleanly without breaking anything.
 
-### 2. The "What-If" — Entä jos?
-Entä jos sinua pyydetään haastatteluun ja rekrytoija sanoo: "Näin portfoliosi — vaikuttava. Mutta miksi olet rakentanut sovelluksia sen sijaan, että keskittyisit 100% hoitotyöhön?" Miten vastaisit niin, että vahvistat asemaasi etkä puolustele?
+### 2. Dual-Layer AI Discovery (`llms.txt` + `data/profile.json` + JSON-LD)
+- **Why all three:** JSON-LD feeds classic search engines (Google Rich Results), `data/profile.json` gives agents strict typed fields (like `isMedicalDevice: false` and `creditsTarget.isGoalOnly: true`), and `llms.txt` gives LLMs a concise, token-efficient Markdown briefing with copy-pasteable fact boundaries.
+- **Trade-off:** You now maintain a **Single Source of Truth**. Whenever you cross 140 op or finish a placement, update `index.html`, `llms.txt`, and `data/profile.json` in the same commit.
+
+### 3. Omitting Empty Optional URLs & Masking Referee PII
+- Instead of shipping `"linkedin": "REPLACE_WITH_LINKEDIN_URL"`, we cleanly omitted optional fields that don't exist yet.
+- Referee names stay out of `llms.txt` and `data/profile.json` (`availableOnRequest: true`) so personal contact info isn't scraped into AI training corpora or recruiting indexes.
+
+### 4. Local-Date Expiration for Seasonal Availability
+- Rather than manually deleting the "Christmas 2026–2027" text on January 16, `[data-valid-through="2027-01-15"]` auto-hides in `main.js` using explicit local `new Date(year, month - 1, day, 23, 59, 59, 999)` parsing (no UTC timezone drift).
+
+---
+
+## The Struggle Log (Every Bug We Caught & Fixed Today)
+
+| # | Bug / Issue | Root Cause | Fix & Lesson |
+|---|---|---|---|
+| 1 | `Prosessianalyysi & prototypointiProsessianalyysi &amp; prototypointi` | Visual-editor duplicate + double-escaped entity | Rendered once cleanly as `Prosessianalyysi &amp; prototypointi` |
+| 2 | `jokakehittää` & missing space in hero | Line break/span glued words in plain-text extraction | Clean headline with real whitespace around `<span class="accent">` |
+| 3 | `päihdetyöUusin` | `Uusin` badge nested inline inside `<h3>` with no space | Separated into sibling inside `.timeline-title-row` flex container |
+| 4 | `Suosittelija:Yhteystiedot` | Missing space after `</strong>` | Fixed to `<strong>Suosittelija:</strong> Yhteystiedot...` |
+| 5 | `Influenssarokotuksen anno` | Finnish typo | Fixed to `anto` |
+| 6 | `ammattiliitännäistä opintoja` | Unnatural Finnish grammar | Fixed to `Kuuluu hoitotyön ammatillisiin opintoihin` |
+| 7 | `ympärillä olevat rajoitukset` | Unnatural Finnish grammar | Fixed to `näiden rajoitusten ehdoilla` |
+| 8 | Hype word `salamannopeasti` & legal title risk | `<h2>Sairaanhoitaja, jolla on IT-tausta</h2>` & `mailto:?subject=Sairaanhoitajan%20sijaisuus` | Replaced with calm tone and strict `sairaanhoitajaopiskelija` + generic `Sijaisuuskysely` |
+| 9 | Identical link labels (`GitHub`, `Avaa sovellus`) | Screen readers & AI agents couldn't tell 5 cards apart | Unique project-specific `<summary>` text and `aria-label` including visible text verbatim |
+| 10 | Raw newline inside JS single-quoted string | Found in `sections-reference.html` `#copy-ai-btn` snippet | Escaped as `\n\n` and verified with `node --check main.js` |
+| 11 | Injected editor noise (`data-page-node-id`, `__dm_no_drag_style__`) | Leftover attributes from a drag-drop web editor | Rewrote clean semantic HTML from scratch |
+| 12 | Handoff package untracked in repo root | Contains `REPLACE_WITH_*` templates that could pollute GitHub Pages | Added `portfolio-agent-handoff-package/` to `.gitignore` |
+
+---
+
+## The Engineer's Mindset
+
+1. **Automated Guardrails Beat Memory:** Running `verify_portfolio.py` turned 12 human checklist items into a repeatable regression test. Now any future typo, glued badge, leaked referee name, or `REPLACE_WITH_` marker fails fast before deploy.
+2. **WCAG 2.5.3 ("Label in Name"):** Whenever you add `aria-label` to a button or link, start with or include the **exact visible text** (e.g., visible `"Avaa demo"` → `aria-label="Avaa demo — Tarvikejärjestelmä"`). That way voice-control users saying *"Click Avaa demo"* still hit the right target.
+3. **Graceful Degradation:** The AI copy button tries `fetch('./llms.txt')` first, but if someone opens `index.html` directly via `file://` (where `fetch` fails due to browser CORS), it falls back to a concise built-in Markdown summary instead of breaking.
+4. **Branch First, Merge After Human Read-Aloud:** Keeping all changes on `feat/human-first-ai-ready-v2` protects the live GitHub Pages site until Liutao reads the Finnish copy aloud and confirms it sounds authentic.
+
+---
+
+## Interactive Knowledge Check
+
+### 1. The "Why" Question
+Why did we hide the `React 19`, `Firebase`, `OCR`, and `ARIA` tags inside native `<details>` elements instead of putting them prominently at the top of each project card — even though recruiters in tech usually love seeing tech stacks right away?
+
+### 2. The "What-If" Question
+Suppose in March 2027 you cross **140/210 op** and Diak confirms you are eligible for nurse substitutions. Which **exact files and fields** must you update together so human visitors and AI search assistants never contradict each other?
 
 ### 3. The "Debug" Challenge
-Navigaatiopalkki käyttää nyt `background: rgba(255, 255, 255, 0.95)` kun scrollataan. Entä jos käyttäjä on sivuston footer-osiossa (tumma tausta) ja scrollaa takaisin ylös — onko mahdollista, että nav-palkki näyttää "kelluvalta" eri tavalla vaalealla vs tummalla taustalla? Miksi/miksi ei?
+Look at the `data-valid-through="2027-01-15"` helper in `main.js`. If someone had written `new Date('2027-01-15')` and compared it directly against `new Date()` in Helsinki (`UTC+2`), what subtle off-by-hours bug could happen on the evening of January 15, 2027?
