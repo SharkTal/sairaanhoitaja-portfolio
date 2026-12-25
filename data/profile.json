@@ -56,7 +56,8 @@
       {
         "name": "Suomi",
         "code": "fi",
-        "level": "työkieli"
+        "level": "työkieli",
+        "context": "potilaskeskustelut, Apotti-kirjaaminen ja lääkäriyhteistyö"
       },
       {
         "name": "Englanti",
@@ -174,7 +175,11 @@
       ],
       "reflection": "Avohoidon potilaat ovat usein hyvässä toimintakyvyssä ja ennuste on hyvä — opettelin kohtaamaan heidät ilman oletuksia.",
       "reference": {
-        "availableOnRequest": true
+        "availableOnRequest": true,
+        "roles": [
+          "ohjaaja (DKT)",
+          "vastaanoton yhteistyölääkäri"
+        ]
       }
     },
     {
@@ -420,7 +425,7 @@
       "LLM-integraatiot (Gemini, DeepSeek, Azure AI)"
     ],
     "other": [
-      "Suomi (työkieli), Englanti (sujuva), Kiina (äidinkieli)",
+      "Suomi (työkieli — potilaskeskustelut, Apotti-kirjaaminen ja lääkäriyhteistyö), Englanti (sujuva), Kiina (äidinkieli)",
       "IT-tradenomi (Haaga-Helia)",
       "Microsoft Certified: Azure AI Engineer Associate"
     ]

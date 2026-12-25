@@ -34,7 +34,7 @@ Liutao Gao is a nursing student (sairaanhoitajaopiskelija) at Diaconia Universit
 3. **Selkeä viestintä ja lääkitysturvallisuus:** Suomi työkielenä, sujuva englanti ja kiina äidinkielenä; LOVe-lääkelupa ja huolellinen kaksoistarkistuskulttuuri.
 
 ## Kliiniset harjoittelut (5 jaksoa) & kansainvälinen vaihto
-- **11/2026 – 12/2026 (8 op, uusin):** HUS Psykiatria — Vihdin psykiatrian vastaanotto, Nummela. DKT- ja MBT-työotteet, depot-injektiot ja kaksoistarkistus, Mielenterveystalon digiohjelmat, turvasuunnitelmat.
+- **11/2026 – 12/2026 (8 op, uusin):** HUS Psykiatria — Vihdin psykiatrian vastaanotto, Nummela. DKT- ja MBT-työotteet, depot-injektiot ja kaksoistarkistus, Mielenterveystalon digiohjelmat, turvasuunnitelmat. (Suosittelijat: ohjaaja sekä vastaanoton yhteistyölääkäri — yhteystiedot pyynnöstä.)
 - **05/2026 – 08/2026 (kesätyö) & 08/2026 – 10/2026 (harjoittelu):** Attendo Vuoripirtti, Espoo. Itsenäinen lääkehoito LOVe-luvalla (p.o., s.c., injektiot), saattohoito, ryhmäaktiviteetit, Apotti-kirjaus, osallistuminen puhekirjauksen kehittämiseen.
 - **04/2026 – 05/2026:** HUS Tammisairaala — Silmätautien päivystys. ABCDE-triage, näöntarkastus, silmänpaine, OCT, biomikroskooppiavustus, puhelintulkkaus.
 - **02/2026 – 03/2026:** HUS Siltasairaala — Ortopedian ja traumatologian osasto S6. Pre/post-op-seuranta, IV-lääkkeet, verensiirrot, kirurginen haavanhoito, kotiuttaminen ja Apotti.
@@ -69,5 +69,5 @@ Liutao Gao is a nursing student (sairaanhoitajaopiskelija) at Diaconia Universit
 ## Osaaminen & kielet
 - Kliininen: Lääkehoito (p.o., i.v., s.c.) & LOVe-lupa, ABCDE-triage, pre/post-op-kirurgia, verensiirto, haavanhoito, silmätutkimukset (visus, tonometria, OCT), geriatrinen hoitotyö & muistisairaat, saattohoito, psykiatrinen hoitotyö (DKT, MBT), potilasturvallisuus & aseptiikka.
 - Teknologia: Apotti-potilastietojärjestelmä, Prosessianalyysi & prototypointi, Firebase (Auth, Firestore, Hosting), Microsoft 365 / SharePoint, HTML/CSS/JS, Vite, PWA, React 19, OCR & LLM-integraatiot (Gemini, DeepSeek, Azure AI), saavutettavuus (ARIA).
-- Kielet: Suomi (työkieli), Englanti (sujuva), Kiina (äidinkieli).
+- Kielet: Suomi (työkieli — potilaskeskustelut, Apotti-kirjaaminen ja lääkäriyhteistyö), Englanti (sujuva), Kiina (äidinkieli).
 - Tutkinnot & sertifikaatit: IT-tradenomi (Haaga-Helia), LOVe-lääkelupa, Microsoft Certified: Azure AI Engineer Associate.

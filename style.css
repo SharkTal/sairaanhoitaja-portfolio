@@ -1373,7 +1373,14 @@ img { max-width: 100%; height: auto; display: block; }
   .timeline-dot { left: 0; width: 40px; height: 40px; }
   .timeline-dot svg { width: 18px; height: 18px; }
   .timeline-card { padding: 20px 18px; }
-  .timeline-date { white-space: normal; }
+  .timeline-title { min-width: 0; }
+  .timeline-date {
+    white-space: normal;
+    flex-shrink: 1;
+    max-width: 100%;
+    border-radius: 12px;
+    line-height: 1.4;
+  }
   .experience-group-label { padding-left: 58px; }
   .experience-group-label::before { left: 0; width: 40px; }
 
